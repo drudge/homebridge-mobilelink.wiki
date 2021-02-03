@@ -1,18 +1,22 @@
-# FAQ
-
 ### What does this plugin do?
 
 My goal was to get basic automation in place with the Home+ app that automatically turns certain accessories off when running on generator power. I'm happy to report that the plugin does indeed achieve my goal.
 
 It creates a new Outlet on your Homebridge. The Outlet will set In Use based on when the generator is detected to be running.
 
+***
+
 ### Why is the outlet always `On`?
 
 The Outlet will be `On` as long as the generator is on standby and reachable via WiFi. If the generator is running, the outlet's `In Use` property will change. This is the main trigger for automations.
 
+***
+
 ### Why can't I power on/off the generator with the outlet?
 
 I have not found a way to remotely active or disable the generator through the Mobile App. If you've seen any app or way to accomplish this, please let me know and I'll research how to make it work in this plugin.
+
+***
 
 ### How do I generate an auth token?
 
